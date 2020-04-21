@@ -2,7 +2,7 @@
 
 [Herramienta para PlantUML](https://plantuml-editor.kkeisuke.com/)
 
-[API para los mapas](https://github.com/Leaflet/Leaflet)
+[Repositorio de Leaflet](https://github.com/Leaflet/Leaflet)
 
 [Tutorial rapido para hacer una app de SOLID](https://solid.inrupt.com/docs/app-on-your-lunch-break)
 
